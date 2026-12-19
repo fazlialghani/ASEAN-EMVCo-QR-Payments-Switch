@@ -17,14 +17,14 @@ int main() {
     const std::string cases[] = {"1.234", "", "1,5", "abc",
                                 "12530376454020126340"};   // 20 digits: overflowed before
     int bad = 0;
-    for (std::size_t i = 0; i < 4; i++) {
+    for (std::size_t i = 0; i < 5; i++) {
         try {
             parseAmount(cases[i]);
         } catch (const std::invalid_argument &) {
             ++bad;
         }
     }
-    assert(bad == 4);
+    assert(bad == 5);
 
     ///// end-to-end test, complete payload
     const std::string p = "00020101021226340016A0000000000000010110MRC0042TH15204581253037645406150.005802TH5914SOMTAM BANGKOK6007BANGKOK6304C871";

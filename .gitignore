@@ -5,4 +5,6 @@ run_crc_tests
 run_ledger_tests
 *.dSYM/
 *.o
-.DS_Store
+.DS_Storemake_payload
+run_scheme_tests
+run_switch_tests
